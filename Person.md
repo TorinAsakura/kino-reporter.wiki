@@ -1,3 +1,4 @@
+[Github Issue →](https://github.com/atls/kino-reporter/issues/20) 
 # Персона
 
 Персона это сущность, которая хранит в себе информацию о персоне и её конфигурации. 
